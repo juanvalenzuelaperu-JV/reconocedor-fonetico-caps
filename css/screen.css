@@ -1,0 +1,159 @@
+@charset "UTF-8";#iosButton,article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}@font-face{font-family:Poppins;font-style:normal;font-weight:400;src:url(https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfedw.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:italic;font-weight:400;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:italic;font-weight:500;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:normal;font-weight:200;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:normal;font-weight:300;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf) format('truetype')}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-stretch:normal;src:url(https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf) format('truetype')}a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,body,canvas,caption,center,cite,code,dd,del,details,dfn,div,dl,dt,em,embed,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,label,legend,li,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,small,span,strike,strong,sub,summary,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video{margin:0;padding:0;border:0;font:inherit;vertical-align:baseline;box-sizing:border-box}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:after,blockquote:before,q:after,q:before{content:'';content:none}table{border-collapse:collapse;border-spacing:0}@keyframes sonar-animation{0%{width:6rem;height:6rem;opacity:0}15%{opacity:1}100%{width:20rem;height:20rem;opacity:0}}@keyframes sprite{0%{background-position:0}100%{background-position:-2010px}}.music-box__hand-animation-sprite{display:block;overflow:hidden;background-repeat:no-repeat;background-image:url(../img/finger_anim.png);width:201px;height:201px;background-size:2211px;animation:sprite .6s steps(10) infinite;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%)}#iosButton,body,html{height:100%;width:100%}.spinner{animation:rotation 1.4s linear infinite;stroke:#fff}@keyframes rotation{0%{transform:rotate(0)}100%{transform:rotate(270deg)}}.circle{stroke-dasharray:187;stroke-dashoffset:0;transform-origin:center;animation:turn 1.4s ease-in-out infinite}@keyframes turn{0%{stroke-dashoffset:187}50%{stroke-dashoffset:46.75;transform:rotate(135deg)}100%{stroke-dashoffset:187;transform:rotate(450deg)}}@font-face{font-family:icons;src:url(../bin/fonts/icons/icons.eot);src:url(../bin/fonts/icons/icons.eot?#iefix) format("eot"),url(../bin/fonts/icons/icons.woff) format("woff"),url(../bin/fonts/icons/icons.ttf) format("truetype"),url(../bin/fonts/icons/icons.svg#icons) format("svg")}.icon-808:before,.icon-bird:before,.icon-computer:before,.icon-draw:before,.icon-flute:before,.icon-guy:before,.icon-harp:before,.icon-mic:before,.icon-piano-01-reverse-01:before,.icon-piano-01:before,.icon-trombone:before,.icon-wave:before,.icon-wine:before{font-family:icons;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;text-transform:none}.icon-808:before{content:""}.icon-bird:before{content:""}.icon-computer:before{content:""}.icon-draw:before{content:""}.icon-flute:before{content:""}.icon-guy:before{content:""}.icon-harp:before{content:""}.icon-mic:before{content:""}.icon-piano-01-reverse-01:before{content:""}.icon-piano-01:before{content:""}.icon-trombone:before{content:""}.icon-wave:before{content:""}.icon-wine:before{content:""}html{font-size:62.5%}body,html{color:#000;font-family:Roboto,sans-serif;background-color:#141414}#iosButton{position:fixed;z-index:5000;background-color:#fff}#iosButton.hide{display:none}.music-box__buttons{position:fixed;bottom:0;z-index:100;white-space:nowrap;background-color:#111;padding-left:2rem;padding-top:1.3rem;padding-bottom:1.3rem;width:100%;text-align:center;overflow-x:scroll;scrollbar-width:none}
+.music-box__buttons::-webkit-scrollbar{display:none}.music-box__buttons__button{background-color:#333;color:#EEE;width:9rem;height:9rem;display:inline-block;border-radius:30rem;overflow:hidden;box-shadow:1px 1px 1px 1px rgba(0,0,0,.1);margin-right:1.1rem;position:relative;text-align:center;vertical-align:middle;cursor:pointer}.music-box__buttons__button.selected{background-color:#3BC16F}.music-box__buttons__button:active,.music-box__buttons__button:visited{background-color:#333}.music-box__buttons__button .icon{vertical-align:middle;display:inline-block;font-size:7rem;line-height:125%;pointer-events:none}.music-box__buttons__button img{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80%;height:80%;margin:auto;pointer-events:none;display:none}.music-box__modal,canvas{position:fixed;width:100%}canvas{top:0;left:0;height:calc(100% - 11.8rem)}#legend{display:none}.music-box__tool-tip{position:fixed;top:50%;left:50%;color:#fff;background-color:#fe632d;padding:2rem;z-index:100;transform:translate(-50%,-50%);font-size:1.2rem;text-transform:uppercase}.music-box__modal{display:none;top:0;left:0;z-index:200;height:100%;background-color:rgba(0,0,0,.8)}@keyframes rotate{from{transform:rotate(0)}to{transform:rotate(360deg)}}.music-box__modal__message{position:fixed;top:40%;left:50%;width:100%;transform:translate(-50%,-50%);padding:3rem;border-radius:.2rem}.music-box__modal__message svg{display:block;margin-left:auto;margin-right:auto}.music-box__modal__message img{width:10vw;height:10vw;transform:rotate(0);animation:rotate .7s linear infinite}.music-box__modal__message__text{color:#fff;font-size:4rem;font-weight:200;text-align:center;margin-bottom:3.5rem;text-transform:capitalize}.music-box__modal__message__explainer{color:#fff;font-size:2rem;font-weight:200;text-align:center;margin-top:3.5rem}.music-box__modal__icon{color:#fff;font-size:7rem;position:absolute;left:50%;top:50%;transform:translate(-50%,-46%)}.music-box__modal__record-rings{position:absolute;width:20rem;height:20rem;border:.1rem solid #3BC16F;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:30rem;animation-name:sonar-animation;animation-duration:2s;animation-iteration-count:infinite;animation-timing-function:ease-out;opacity:0}.music-box__modal__record-rings:nth-child(1){animation-delay:0s}.music-box__modal__record-rings:nth-child(2){animation-delay:.3s}.music-box__modal__record-rings:nth-child(3){animation-delay:.6s}.music-box__modal__record-rings:nth-child(4){animation-delay:.9s}.music-box__modal__record-rings:nth-child(5){animation-delay:1.2s}#fileDrop{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);opacity:0;pointer-events:none;z-index:-1;transition:opacity .2s}#fileDrop.active{opacity:1;z-index:100}#fileDrop.pointer-events{pointer-events:auto}.file-overlay{position:absolute;top:4rem;left:4rem;width:calc(100% - 8rem);height:calc(100% - 8rem);border:1px dashed #fff}.file-overlay-description{position:absolute;top:50%;left:50%;color:#fff;transform:translate(-50%,-50%);font-family:Poppins,sans-serif;font-weight:400;font-size:3.2rem}/* ADAPTACION MOVIL ANDROID */
+@media screen and (max-width: 600px) {
+  .music-box__buttons {
+    padding: 8px 8px;
+    padding-bottom: calc(8px + env(safe-area-inset-bottom));
+    text-align: left;
+  }
+
+  .music-box__buttons__button {
+    width: 60px;
+    height: 60px;
+    margin-right: 6px;
+  }
+
+  .music-box__buttons__button .icon {
+    font-size: 42px;
+    line-height: 140%;
+  }
+
+  canvas {
+    height: calc(100% - 85px);
+  }
+
+  .music-box__modal__message__text {
+    font-size: 2.5rem;
+  }
+}
+
+
+/* ===== AJUSTE DE ESPACIO: ESPECTROGRAMA Y CONTROLES ===== */
+.music-box__buttons {
+  padding: .8rem 1.2rem;
+}
+
+.music-box__buttons__button {
+  width: 6.8rem;
+  height: 6.8rem;
+  margin-right: .65rem;
+}
+
+.music-box__buttons__button .icon {
+  font-size: 5rem;
+  line-height: 125%;
+}
+
+canvas {
+  height: calc(100% - 8.4rem);
+}
+
+@media screen and (max-width: 600px) {
+  .music-box__buttons {
+    padding: 6px 8px;
+    padding-bottom: calc(6px + env(safe-area-inset-bottom));
+  }
+
+  .music-box__buttons__button {
+    width: 54px;
+    height: 54px;
+    margin-right: 5px;
+  }
+
+  .music-box__buttons__button .icon {
+    font-size: 38px;
+    line-height: 140%;
+  }
+
+  canvas {
+    height: calc(100% - 66px - env(safe-area-inset-bottom));
+  }
+}
+/* ===== FIN DEL AJUSTE ===== */
+
+
+/* ===== CORRECCION DEL AREA BLANCA Y DIMENSION DEL CANVAS ===== */
+html, body {
+  background: #141414;
+  overflow: hidden;
+}
+
+#spectrogram {
+  display: block;
+  background-color: #141414;
+  height: calc(100% - 8.4rem);
+}
+
+@media screen and (max-width: 600px) {
+  #spectrogram {
+    height: calc(100% - 66px - env(safe-area-inset-bottom));
+  }
+}
+/* ===== FIN DE LA CORRECCION ===== */
+
+
+/* ===== LABORATORIO DE INTERPRETACIÓN FONÉTICA ===== */
+#phoneticsPanel {
+  position: fixed;
+  z-index: 90;
+  top: 16px;
+  left: 16px;
+  width: min(360px, calc(100vw - 32px));
+  max-height: calc(100% - 112px);
+  overflow-y: auto;
+  padding: 16px;
+  color: #f5f5f5;
+  background: rgba(18, 22, 30, .94);
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 14px;
+  box-shadow: 0 12px 34px rgba(0,0,0,.34);
+  font-family: Roboto, sans-serif;
+  line-height: 1.35;
+  backdrop-filter: blur(12px);
+}
+#phoneticsPanel .ph-head {display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+#phoneticsPanel .ph-title {font-size:15px;font-weight:500;letter-spacing:.02em}
+#phoneticsPanel .ph-status {font-size:10px;color:#a8e6c0;text-transform:uppercase;letter-spacing:.08em}
+#phoneticsPanel .ph-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#phoneticsPanel .ph-metric {padding:9px 10px;background:rgba(255,255,255,.06);border-radius:9px}
+#phoneticsPanel .ph-metric span {display:block;color:#aeb8c7;font-size:10px;margin-bottom:3px}
+#phoneticsPanel .ph-metric strong {font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+#phoneticsPanel .ph-vowel {margin-top:10px;padding:10px;background:rgba(255,255,255,.06);border-radius:9px}
+#phoneticsPanel .ph-vowel strong {display:block;font-size:15px;color:#ffd27a;margin-top:3px}
+#phoneticsPanel .ph-chart-wrap {margin-top:10px}
+#phoneticsPanel .ph-chart-title {font-size:10px;color:#aeb8c7;margin-bottom:5px}
+#phoneticsPanel canvas {position:static;width:100%;height:auto;display:block;background:#101722;border-radius:8px}
+#phoneticsPanel .ph-foot {font-size:10px;color:#9da8b8;line-height:1.4;margin-top:9px}
+#phoneticsPanel.ph-hidden {display:none}
+#phoneticsToggle {
+  position:fixed;z-index:110;top:16px;right:16px;border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;padding:9px 13px;background:rgba(20,20,20,.88);color:#fff;
+  font:500 12px Roboto,sans-serif;cursor:pointer
+}
+@media(max-width:600px) {
+  #phoneticsPanel {top:10px;left:10px;width:min(290px,calc(100vw - 20px));padding:11px;max-height:calc(100% - 88px)}
+  #phoneticsPanel .ph-metric strong {font-size:16px}
+  #phoneticsToggle {top:10px;right:10px;padding:8px 10px;font-size:11px}
+  #phoneticsPanel .ph-foot {font-size:9px}
+}
+/* ===== FIN DEL LABORATORIO DE INTERPRETACIÓN FONÉTICA ===== */
+
+
+
+/* ===== PROTOTIPO DE RECONOCIMIENTO IPA ===== */
+#phonemeRecognizer{position:fixed;z-index:95;right:16px;top:58px;width:min(390px,calc(100vw - 32px));max-height:calc(100% - 140px);overflow:auto;padding:14px;color:#f5f5f5;background:rgba(18,22,30,.96);border:1px solid rgba(255,255,255,.18);border-radius:13px;box-shadow:0 12px 34px rgba(0,0,0,.34);font:12px/1.4 Roboto,sans-serif}
+#phonemeRecognizer.pr-hidden{display:none}
+#phonemeRecognizer .pr-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:10px}
+#phonemeRecognizer .pr-head strong{font-size:14px}
+#phonemeRecognizer #prStatus{font-size:9px;color:#ffd27a;letter-spacing:.06em}
+#phonemeRecognizer .pr-modes,#phonemeRecognizer .pr-actions{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+#phonemeRecognizer button,#prToggle{border:1px solid rgba(255,255,255,.2);border-radius:7px;padding:8px 10px;background:#293343;color:#fff;font:11px Roboto,sans-serif;cursor:pointer}
+#phonemeRecognizer button.active,#phonemeRecognizer #prLoad{background:#d9b66b;color:#17202c;border-color:#d9b66b}
+#phonemeRecognizer button:disabled{opacity:.45;cursor:not-allowed}
+#phonemeRecognizer .pr-note{color:#bdc7d4;font-size:10px;line-height:1.45}
+#phonemeRecognizer .pr-result{margin-top:10px;padding:11px;border-radius:8px;background:rgba(255,255,255,.07)}
+#phonemeRecognizer .pr-result span{display:block;color:#aeb8c7;font-size:10px}
+#phonemeRecognizer .pr-result strong{display:block;margin-top:7px;color:#ffd27a;font-size:20px;line-height:1.5;overflow-wrap:anywhere}
+#phonemeRecognizer .pr-foot{margin-top:9px;color:#9da8b8;font-size:9px;line-height:1.45}
+#prToggle{position:fixed;z-index:115;right:16px;top:16px;border-radius:999px;background:rgba(20,20,20,.9)}
+@media(max-width:600px){#phonemeRecognizer{top:52px;right:10px;width:min(320px,calc(100vw - 20px));padding:11px;max-height:calc(100% - 110px)}#prToggle{top:10px;right:10px;padding:8px 10px;font-size:10px}}
